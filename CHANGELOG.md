@@ -1,5 +1,9 @@
 # Upcoming
 
+## Breaking changes
+
+* Removed the optional `coordinates` column from `FiberPhotometryTable`. The position of each fiber goes in the `fiber_insertion` of the `OpticalFiber` its row references. [PR #67](https://github.com/catalystneuro/ndx-fiber-photometry/pull/67)
+
 ## Features
 
 * Added `ModulatedResponseSeries` and `DeltaFOverFResponseSeries`, which extend `FiberPhotometryResponseSeries` with a `control_fiber_photometry_table_region` alongside a required `fiber_photometry_table_region`. The control region is required for a raw modulated series and optional for a dF/F series, whose baseline can come from the signal channel alone. [PR #64](https://github.com/catalystneuro/ndx-fiber-photometry/pull/64)
