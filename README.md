@@ -738,7 +738,6 @@ classDiagram
             columns
             --------------------------------------
             location : VectorData[str]
-            coordinates : VectorData[float[3]]
             indicator : VectorData[Indicator]
             notes : VectorData[str]
             optical_fiber : VectorData[OpticalFiber]
