@@ -38,23 +38,6 @@ groups:
     shape:
     - null
     doc: Location of fiber.
-  - name: coordinates
-    neurodata_type_inc: VectorData
-    dtype: float
-    dims:
-    - num_rows
-    - x,y,z
-    shape:
-    - null
-    - 3
-    doc: Relative coordinates of fiber in multi-fiber array. If single fiber,
-      use None.
-    quantity: '?'
-    attributes:
-    - name: unit
-      dtype: text
-      value: millimeters
-      doc: coordinates unit
   - name: excitation_wavelength_in_nm
     neurodata_type_inc: VectorData
     dtype: float

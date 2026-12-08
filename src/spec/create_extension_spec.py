@@ -61,16 +61,6 @@ def main():
                 neurodata_type_inc="VectorData",
             ),
             NWBDatasetSpec(
-                name="coordinates",
-                doc="Relative coordinates of fiber in multi-fiber array. If single fiber, use None.",
-                dtype="float",
-                shape=(None, 3),
-                dims=("num_rows", "x,y,z"),
-                neurodata_type_inc="VectorData",
-                quantity="?",
-                attributes=[NWBAttributeSpec(name="unit", doc="coordinates unit", value="millimeters", dtype="text")],
-            ),
-            NWBDatasetSpec(
                 name="excitation_wavelength_in_nm",
                 doc="Wavelength of excitation light in nanometers. NaN only for a row recorded with no excitation, "
                 "such as a dark measurement with the excitation source off.",

@@ -32,4 +32,4 @@ def test_dims_are_declared():
     for column in table.datasets:
         if column.name is not None:
             assert column.dims is not None, column.name
-    assert table.get_dataset("coordinates").dims == ["num_rows", "x,y,z"]
+    assert "coordinates" not in [column.name for column in table.datasets]
